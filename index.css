@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #020817;
+  color: #f1f5f9;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0f172a; }
+::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
+
+/* Placeholders */
+input::placeholder,
+textarea::placeholder {
+  color: #475569;
+}
+
+/* Select dropdown */
+select option {
+  background: #1e293b;
+}
+
+/* Table row hover */
+.lead-row:hover {
+  background: #1e293b !important;
+  transition: background 0.15s;
+}
+
+/* Button hover */
+.btn-action:hover {
+  opacity: 0.8;
+}
